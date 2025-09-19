@@ -291,23 +291,7 @@ const megaMenuData = {
       description: "How to write professional business emails.",
     },
     // ...add more topics as needed
-  ],
-  Games: [
-    {
-      title: "Grammar Bingo",
-      pdfUrl: "/pdfs/grammar-bingo.pdf",
-      description: "A fun bingo game to practice grammar.",
-    },
-    // ...add more topics as needed
-  ],
-  Ideas: [
-    {
-      title: "Classroom Debates",
-      pdfUrl: "/pdfs/debates.pdf",
-      description: "Ideas for organizing classroom debates.",
-    },
-    // ...add more topics as needed
-  ],
+  ]
 };
 
 const MegaMenu = ({ activeCategory, onClose }) => {
@@ -324,39 +308,39 @@ const MegaMenu = ({ activeCategory, onClose }) => {
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2">
           {topics.map((topic, idx) => {
             // If Academic English, use Link to detail page
-            if (activeCategory === 'Academic English') {
-              return (
-                <Link
-                  key={idx}
-                  to={`/academic/${encodeURIComponent(topic.title.replace(/\s+/g, '-').toLowerCase())}`}
-                  onClick={onClose}
-                  className="block px-4 py-3 bg-white hover:bg-blue-50 border-b border-gray-200 text-gray-800 font-medium text-base transition-all duration-150 rounded-none text-left cursor-pointer focus:outline-none focus:bg-blue-100"
-                  style={{
-                    minHeight: "44px",
-                    display: "flex",
-                    alignItems: "center",
-                  }}
-                >
-                  {topic.title}
-                </Link>
-              );
-            } else if (activeCategory === 'Functional Language') {
-              return (
-                <Link
-                  key={idx}
-                  to={`/functional-language/${encodeURIComponent(topic.title.replace(/\s+/g, '-').toLowerCase())}`}
-                  onClick={onClose}
-                  className="block px-4 py-3 bg-white hover:bg-green-50 border-b border-gray-200 text-gray-800 font-medium text-base transition-all duration-150 rounded-none text-left cursor-pointer focus:outline-none focus:bg-green-100"
-                  style={{
-                    minHeight: "44px",
-                    display: "flex",
-                    alignItems: "center",
-                  }}
-                >
-                  {topic.title}
-                </Link>
-              );
-            } else {
+            // if (activeCategory === 'Academic English') {
+            //   return (
+            //     <Link
+            //       key={idx}
+            //       to={`/academic/${encodeURIComponent(topic.title.replace(/\s+/g, '-').toLowerCase())}`}
+            //       onClick={onClose}
+            //       className="block px-4 py-3 bg-white hover:bg-blue-50 border-b border-gray-200 text-gray-800 font-medium text-base transition-all duration-150 rounded-none text-left cursor-pointer focus:outline-none focus:bg-blue-100"
+            //       style={{
+            //         minHeight: "44px",
+            //         display: "flex",
+            //         alignItems: "center",
+            //       }}
+            //     >
+            //       {topic.title}
+            //     </Link>
+            //   );
+            // } else if (activeCategory === 'Functional Language') {
+            //   return (
+            //     <Link
+            //       key={idx}
+            //       to={`/functional-language/${encodeURIComponent(topic.title.replace(/\s+/g, '-').toLowerCase())}`}
+            //       onClick={onClose}
+            //       className="block px-4 py-3 bg-white hover:bg-green-50 border-b border-gray-200 text-gray-800 font-medium text-base transition-all duration-150 rounded-none text-left cursor-pointer focus:outline-none focus:bg-green-100"
+            //       style={{
+            //         minHeight: "44px",
+            //         display: "flex",
+            //         alignItems: "center",
+            //       }}
+            //     >
+            //       {topic.title}
+            //     </Link>
+            //   );
+            // } else {
               return (
                 <a
                   key={idx}
@@ -373,7 +357,7 @@ const MegaMenu = ({ activeCategory, onClose }) => {
                   {topic.title}
                 </a>
               );
-            }
+            // }
           })}
         </div>
       )}

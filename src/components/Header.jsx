@@ -43,8 +43,6 @@ function Header() {
     { name: 'Vocabulary', path: '/vocabulary' },
     { name: 'Academic English', path: '/academic-english' },
     { name: 'Business English', path: '/business-english' },
-    { name: 'Games', path: '/games' },
-    { name: 'Ideas', path: '/ideas' }
   ];
 
   const isActive = (path) => location.pathname === path
@@ -114,7 +112,7 @@ function Header() {
             </Link>
 
             {/* Search Bar */}
-            <div className="hidden lg:flex flex-1 max-w-3xl mx-12">
+            {/* <div className="hidden lg:flex flex-1 max-w-3xl mx-12">
               <div className="relative w-full">
                 <input
                   type="text"
@@ -129,7 +127,7 @@ function Header() {
                   </svg>
                 </div>
               </div>
-            </div>
+            </div> */}
 
             {/* Auth Buttons & Actions */}
             <div className="flex items-center">
